@@ -95,13 +95,6 @@ For a more comprehensive guide on development guidelines for this project, check
     pytest -v --headed # headed flag to see browser testing
     ```
 
-## Contributors
-
-- Seungmyun Park
-- Shruti Sasi
-- Jiro Amato
-- Luke Ni
-
 ## Contributing
 
 Interested in contributing? Check out the contributing guidelines [here](./CONTRIBUTING.md). Please note that this project is released with a Code of Conduct. By contributing to this project, you agree to abide by its terms.
